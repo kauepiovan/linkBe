@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100%;
+  font-family: "Roboto Flex", sans-serif;
+}
+
+.background {
+  background: url("./public/background.jpg") center/cover no-repeat;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 516px;
+  padding: 52px 24px;
+  background: rgba(63, 67, 68, 0.16);
+  backdrop-filter: blur(5px);
+  border-radius: 19px;
+  box-shadow: 0px 0px 50px 1px #222327;
+  margin: 20px;
+}
+
+.card-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.card-header__profile-img {
+  width: 142px;
+  height: 142px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0px 0px 200px 0px #f1f5fa;
+  margin-bottom: 16px;
+}
+
+.card-header__name {
+  font-size: 36px;
+  font-weight: 200;
+  color: #232526;
+  margin-bottom: 8px;
+}
+
+.card-header__last-name {
+  font-weight: 400;
+  border-bottom: 1px solid currentColor;
+}
+
+.card-header__description {
+  font-size: 20px;
+  font-weight: 100;
+  font-style: italic;
+  color: ;
+  line-height: 1.4;
+}
+
+.card-header__description__emphasis {
+  font-weight: 400;
+  border-bottom: 1px solid;
+}
+
+.card__links {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 80%;
+  margin-top: 40px;
+  list-style: none;
+}
+
+.card__links li {
+  padding: 16px;
+  font-size: 18px;
+  color: #F2F2F2;
+  background: rgba(194, 201, 209, 0.05);
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 100;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: inset 0px 0px 20px 0px #f2f2f22a;
+  border: 0.5px #232526 solid;
+}
+
+.card__links li:hover {
+  background: rgba(194, 201, 209, 0.15);
+  transform: translateY(-2px);
+  box-shadow: inset 0px 0px 20px 0px #f2f2f22a;
+}
+
+.card__links li:hover span {
+  border-bottom: 1px solid;
+}
+
+
+.card__social-links {
+  margin-top: 24px;
+}
