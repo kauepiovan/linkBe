@@ -86,9 +86,7 @@
 }
 
 .card__links li {
-  padding: 16px;
   font-size: 18px;
-  color: #F2F2F2;
   background: rgba(194, 201, 209, 0.05);
   border-radius: 12px;
   text-align: center;
@@ -97,6 +95,20 @@
   transition: all 0.3s ease;
   box-shadow: inset 0px 0px 20px 0px #f2f2f22a;
   border: 0.5px #232526 solid;
+  overflow: hidden; 
+}
+
+.card__links li a {
+  text-decoration: none;
+  color: #F2F2F2;
+  display: block;    
+  padding: 16px;     
+  width: 100%;
+  height: 100%;
+}
+
+.card__links li a:hover {
+  text-decoration: underline;
 }
 
 .card__links li:hover {
@@ -104,11 +116,6 @@
   transform: translateY(-2px);
   box-shadow: inset 0px 0px 20px 0px #f2f2f22a;
 }
-
-.card__links li:hover span {
-  border-bottom: 1px solid;
-}
-
 
 .card__social-links {
   display: flex;
