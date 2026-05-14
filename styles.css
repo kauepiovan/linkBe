@@ -1,5 +1,13 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&display=swap');
 
+:root {
+  --primary-color: #232526;
+  --secondary-color: #F2F2F2;
+  --glass-effect-color: rgba(63, 67, 68, 0.16);
+  --button-color: #24292a52;
+  --font-main: "Roboto Flex", sans-serif;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -26,11 +34,11 @@
   width: 100%;
   max-width: 516px;
   padding: 52px 24px;
-  background: rgba(63, 67, 68, 0.16);
+  background: var(--glass-effect-color);
   backdrop-filter: blur(5px);
   border-radius: 19px;
-  box-shadow: 0px 0px 100px 0px #222327;
-  border: 0.1px #222327 solid;
+  box-shadow: 0px 0px 100px 0px var(--primary-color);
+  border: 0.1px var(--primary-color) solid;
   margin: 20px;
 }
 
@@ -46,15 +54,15 @@
   height: 142px;
   border-radius: 50%;
   object-fit: cover;
-  box-shadow: 0px 0px 200px 0px #f1f5fa;
-  border: 1px solid #232526;
+  box-shadow: 0px 0px 200px 0px var(--secondary-color);
+  border: 1px solid var(--primary-color);
   margin-bottom: 16px;
 }
 
 .card-header__name {
   font-size: 36px;
   font-weight: 200;
-  color: #232526;
+  color: var(--primary-color);
   margin-bottom: 8px;
 }
 
@@ -67,7 +75,7 @@
   font-size: 20px;
   font-weight: 100;
   font-style: italic;
-  color: #232526;
+  color: var(--primary-color);
   line-height: 1.4;
 }
 
@@ -87,20 +95,20 @@
 
 .card__links li {
   font-size: 18px;
-  background: rgba(194, 201, 209, 0.05);
+  background: var(--glass-effect-color);
   border-radius: 12px;
   text-align: center;
   font-weight: 100;
   cursor: pointer;
   transition: all 0.3s ease;
-  box-shadow: inset 0px 0px 20px 0px #f2f2f22a;
-  border: 0.5px #232526 solid;
+  box-shadow: inset 0px 0px 20px 0px var(--glass-effect-color);
+  border: 0.5px var(--primary-color) solid;
   overflow: hidden; 
 }
 
 .card__links li a {
   text-decoration: none;
-  color: #F2F2F2;
+  color: var(--secondary-color);
   display: block;    
   padding: 16px;     
   width: 100%;
@@ -112,9 +120,9 @@
 }
 
 .card__links li:hover {
-  background: rgba(194, 201, 209, 0.15);
+  background: var(--glass-effect-color);
   transform: translateY(-2px);
-  box-shadow: inset 0px 0px 20px 0px #f2f2f22a;
+  box-shadow: inset 0px 0px 20px 0px var(--glass-effect-color);
 }
 
 .card__social-links {
@@ -127,15 +135,10 @@
   margin-top: 50px;
 }
 
-
 .card__social-links img {
   width: 60px;
   height: 80px;
   border-radius: 50%;
-  background-color: #23252627;
-  box-shadow: 0px 0px 60px 0px #23252683;
-}
-
-.card__social-links span:hover {
-  border-bottom: 1px solid #F2F2F2;
+  background-color: var(--button-color);
+  box-shadow: 0px 0px 60px 0px var(--primary-color);
 }
