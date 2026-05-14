@@ -1,14 +1,17 @@
 {
-  "name": "",
-  "avatar": "",
-  "description": "",
-
-  "links": {
-
-  },
-
-  "socialLinks": {
-
-  }
-
+  "name": "Kaue",
+  "lastName": "Piovan",
+  "avatar": "./public/avatar.jpg",
+  "description": "Desenvolvedor de software fullstack",
+  "links": [
+    {"title": "Projetos em destaque", "url": "https://github.com/kauepiovan?tab=repositories"},
+    {"title": "Meu portfolio pessoal", "url": "https://github.com/kauepiovan"},
+    {"title": "Ultimos posts no linkedin", "url": "https://www.linkedin.com/in/kauepiovan/recent-activity/all/"}
+  ],
+  "socialLinks": [
+    {"type": "github", "url": "https://github.com/kauepiovan"},
+    {"type": "linkedin", "url": "https://linkedin.com/in/kauepiovan"},
+    {"type": "gmail", "url": "https://mailto:kaupiovan@gmail.com"},
+    {"type": "instagram", "url": ""}
+  ]
 }
