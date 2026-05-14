@@ -1,57 +1,67 @@
-# Lista de Links
+# LinkBe - Personal Tree Links
 
-Crie uma página semelhante ao [Linktree](https://linktr.ee/), onde usuários possam exibir uma lista de seus links pessoais. Esta aplicação irá extrair informações de um arquivo JSON presente no repositório, proporcionando uma interface personalizada que imita uma mini página de perfil.
+![alt text](image.png)
 
-## 🔨 Requisitos
+O LinkBe é uma página de agregador de links personalizada, inspirada no Linktree. O diferencial deste projeto é que toda a interface é gerada dinamicamente a partir de um arquivo de configuração JSON, permitindo que as informações do perfil e os links sejam alterados sem mexer diretamente no HTML.
 
-- Desenvolva uma página para exibir links no estilo Linktree.
-- A fonte das informações deve ser um arquivo JSON no repositório do código, com os campos:
-  - `{ name, avatar, description, links, socialLinks }`
-- Exiba o avatar e o nome do(a) usuário(a).
-  - O último sobrenome deve estar em **negrito**.
-- Apresente uma breve descrição do usuário.
-- Mostre uma lista com até 5 links.
-- Apresente uma lista de links para redes sociais.
-    - Sugestões: LinkedIn, Facebook, e Instagram.
-    - A lista de redes sociais no arquivo JSON deve ser configurada de forma que novas redes possam ser adicionadas sem necessidade de mudanças no código.
-- Utilize **HTML**, **CSS** e **JavaScript**. Sem frameworks.
-- Faça o design responsivo, priorizando o mobile-first.
+Este projeto foi desenvolvido como um desafio técnico para consolidar conhecimentos em Manipulação de DOM, CSS moderno (Glassmorphism) e Arquitetura BEM.
 
-### Deploy
+## Funcionalidades
+- Renderização Dinâmica: Informações como nome, avatar, descrição e links são consumidas de um arquivo profileSettings.json.
 
-- Ao concluir sua implementação, faça o deploy e submeta sua solução no Codante.io.
+- UI Moderno: Design limpo utilizando efeitos de transparência (Backdrop Filter) e sombras suaves.
 
-## 🔍 Dicas
+- Responsividade: Interface adaptável para dispositivos móveis e desktops (Mobile-First).
 
-- Estruture o arquivo JSON de forma clara e intuitiva. Isto facilitará a adição ou remoção de links e redes sociais no futuro.
-- Concentre-se em fazer um design limpo e fácil de usar, especialmente em dispositivos móveis.
+- Extensibilidade: Facilidade para adicionar novas redes sociais apenas atualizando o JSON.
 
-## 🎨 Design Sugerido
+- Interatividade: Feedback visual de hover e transições suaves nos botões.
 
-Temos uma sugestão de design no Figma. No entanto, sinta-se livre para usar sua criatividade e desenvolver um design único e autêntico.
+## Tecnologias Utilizadas
 
-🔗[Link do Figma](https://www.figma.com/community/file/1290334353760015149)
+- HTML5 (Semântico)
 
-![Design sugerido](https://github.com/codante-io/mp-pagina-de-links/assets/6475893/c9517f38-8ad5-479e-8a93-f5d1d5c114e1)
+- CSS3 (Variáveis, Flexbox e Metodologia BEM)
 
-## 👉🏽 Sobre esse mini-projeto
+- JavaScript ES6+ (Módulos, Fetch/Import de JSON e manipulação de DOM)
 
-### Tecnologias sugeridas
+- Google Fonts (Roboto Flex)
 
-- **HTML**
-- **CSS**
-- **JavaScript**
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,javascript,vscode" />
+  </a>
+</p>
 
-### Pré-requisitos
+## Estrutura do projeto
 
-- Conhecimento básico em `HTML`, `CSS`, e `JavaScript`.
+```
+├── public/              # Ativos estáticos (imagens, ícones SVG)
+├── main.js              # Lógica principal e manipulação do DOM
+├── styles.css           # Estilização completa (BEM)
+├── profileSettings.json # Fonte de dados da aplicação
+└── index.html           # Estrutura base da página
+```
 
-## ❓ FAQ
+## Como rodar o projeto
 
-### Posso utilizar bibliotecas ou frameworks adicionais?
+Como o projeto utiliza JavaScript Modules (type="module"), o navegador exige que ele seja executado através de um servidor local por questões de segurança (CORS).
 
-O foco deste projeto é utilizar HTML, CSS e JavaScript puro, sem dependências adicionais. Por isso, recomendamos que você não utilize bibliotecas ou frameworks externos. A nossa resolução oficial será implementada dessa forma. Porém você é livre para submeter uma solução utilizando quaisquer ferramentas!
+    Clone o repositório.
 
-### Como posso melhorar ainda mais meu projeto após finalizar os requisitos?
+    Abra a pasta no VS Code.
 
-Considere adicionar interatividades, como animações sutis ao passar o mouse sobre os links ou um modo noturno para a interface. Também pode pensar em desenvolver uma funcionalidade que permita a múltiplos usuários criar e personalizar suas próprias listas de links.
+    Use a extensão Live Server (clique com o botão direito no index.html -> Open with Live Server).
+
+    Acesse http://127.0.0.1:5500 no seu navegador.
+
+## Lições Aprendidas
+
+- Arquitetura BEM: Organização de classes CSS para evitar conflitos e melhorar a legibilidade.
+
+- Tratamento de Dados: Como separar a camada de dados (JSON) da camada de visualização (HTML).
+
+- Performance: Uso de propriedades CSS eficientes para animações de entrada e estados de hover.
+
+## Autor
+Desenvolvido por **Kauê Piova** - *maio de 2025*
